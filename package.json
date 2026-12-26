@@ -1,0 +1,20 @@
+{
+  "name": "yasin-automobiles",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node dev.mjs",
+    "start": "node dev.mjs --no-build",
+    "test": "node --test tests/website.test.mjs"
+  },
+  "dependencies": {
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "esbuild": "0.25.5"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
